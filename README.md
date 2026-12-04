@@ -4,7 +4,7 @@
 
 [نشانی دموی آنلاین در GitHub Pages](https://alirezaarabshahi.github.io/filmcheck-web/)
 
-> بک‌اند فیلم‌چک با آخرین نسخهٔ پایدار ASP.NET Core توسعه می‌یابد و به‌زودی در یک مخزن جداگانه در GitHub منتشر می‌شود.
+> بک‌اند فیلم‌چک با ASP.NET Core توسعه می‌یابد. جزئیات دسترسی و راه‌اندازی بک‌اند پس از انتشار در همین README اضافه می‌شود.
 
 ![صفحهٔ خانه در دسکتاپ](docs/screenshots/home.png)
 
