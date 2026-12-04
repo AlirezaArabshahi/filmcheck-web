@@ -1,0 +1,102 @@
+.heading {
+  margin-block: 0 var(--space-6);
+  font-size: 1.75rem;
+}
+
+.section + .section {
+  margin-block-start: var(--space-8);
+}
+
+.section h2 {
+  margin-block: 0;
+  font-size: 1.125rem;
+}
+
+.sectionHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+}
+
+.sectionHeader a {
+  font-size: .875rem;
+  text-underline-offset: .2em;
+}
+
+.posters,
+.week,
+.dayPosters {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.posters,
+.week {
+  display: grid;
+  gap: var(--space-3);
+  overflow-x: auto;
+  padding: var(--space-2) var(--space-1);
+  margin-block-start: var(--space-2);
+}
+
+.posters {
+  grid-auto-flow: column;
+  grid-auto-columns: clamp(7rem, 27vw, 9.5rem);
+}
+
+.week {
+  grid-template-columns: repeat(7, minmax(7rem, 1fr));
+}
+
+.day {
+  min-block-size: 9.5rem;
+  padding: var(--space-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  font-size: .875rem;
+}
+
+.day[aria-current='date'] {
+  border-color: var(--primary);
+}
+
+.day time {
+  display: block;
+  font-weight: 500;
+}
+
+.dayLabel {
+  display: inline-block;
+  color: var(--muted);
+  font-size: .75rem;
+}
+
+.day[aria-current='date'] .dayLabel {
+  padding-inline: var(--space-2);
+  border-radius: var(--radius-sm);
+  color: var(--foreground);
+  background: var(--primary);
+}
+
+.dayPosters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-1);
+  margin-block-start: var(--space-2);
+}
+
+.dayPosters img {
+  display: block;
+  inline-size: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+}
+
+.emptyDay {
+  margin-block: var(--space-2) 0;
+  color: var(--muted);
+}

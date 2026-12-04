@@ -1,0 +1,56 @@
+.card {
+  display: block;
+  min-inline-size: 0;
+  text-decoration: none;
+}
+
+.poster {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+
+.poster img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+.card:hover img {
+  opacity: .9;
+}
+
+.badge {
+  position: absolute;
+  inset-block-start: var(--space-2);
+  inset-inline-start: var(--space-2);
+  padding-inline: var(--space-2);
+  border-radius: var(--radius-sm);
+  background: var(--navbar);
+  color: var(--on-dark);
+  font-size: .75rem;
+}
+
+.title {
+  display: block;
+  margin-block-start: var(--space-2);
+  overflow: hidden;
+  text-align: start;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+.date {
+  color: var(--muted);
+  font-size: .875rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .poster img {
+    transition: opacity 120ms ease;
+  }
+}
