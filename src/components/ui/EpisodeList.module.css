@@ -1,0 +1,35 @@
+.season {
+  padding: var(--space-3);
+  margin-block-end: var(--space-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.season summary {
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.season ol {
+  margin-block: var(--space-2) 0;
+  padding-inline-start: var(--space-6);
+}
+
+.episode {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-3);
+  padding-block: var(--space-1);
+  overflow-wrap: anywhere;
+}
+
+.episode time {
+  color: var(--muted);
+  font-size: .875rem;
+}
+
+.episode input {
+  margin-inline-start: auto;
+  accent-color: var(--primary);
+}

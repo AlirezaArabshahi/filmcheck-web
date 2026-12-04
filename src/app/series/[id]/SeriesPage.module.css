@@ -5,32 +5,3 @@
 .episodes h2 {
   font-size: 1.125rem;
 }
-
-.episodes details {
-  padding: var(--space-3);
-  margin-block-end: var(--space-2);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-}
-
-.episodes summary {
-  cursor: pointer;
-  font-weight: 500;
-}
-
-.episodes ol {
-  margin-block: var(--space-2) 0;
-  padding-inline-start: var(--space-6);
-}
-
-.episodes li {
-  padding-block: var(--space-1);
-  overflow-wrap: anywhere;
-}
-
-.episodes time {
-  display: inline-block;
-  margin-inline-start: var(--space-3);
-  color: var(--muted);
-  font-size: .875rem;
-}

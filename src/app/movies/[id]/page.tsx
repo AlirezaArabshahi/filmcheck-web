@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation'
+import LibraryToggle from '../../../components/ui/LibraryToggle'
 import { findTitle, posterUrl, search } from '../../../lib/catalog'
 import { formatDate } from '../../../lib/dates'
 import shared from '../../../styles/shared.module.css'
@@ -29,6 +30,7 @@ export default async function MoviePage({ params }: { params: Promise<{ id: stri
               {movie.genres.map((genre) => <li key={genre}>{genre}</li>)}
             </ul>
           )}
+          <LibraryToggle kind="movie" id={movie.id} />
         </div>
       </div>
     </main>

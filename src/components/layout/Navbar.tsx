@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
+import { useSession } from '../../context/SessionProvider'
 import styles from './Navbar.module.css'
 
 const links = [
@@ -13,6 +14,7 @@ const links = [
 ]
 
 export default function Navbar() {
+  const { loggedIn, setLoggedIn } = useSession()
   const pathname = usePathname().replace(/\/$/, '') || '/'
 
   return (
@@ -26,7 +28,11 @@ export default function Navbar() {
             </Link>
           ))}
         </div>
-        <Link className={styles.account} href="/login">ورود</Link>
+        {loggedIn ? (
+          <button type="button" className={styles.account} onClick={() => setLoggedIn(false)}>خروج</button>
+        ) : (
+          <Link className={styles.account} href="/login">ورود</Link>
+        )}
       </nav>
     </header>
   )

@@ -1,5 +1,9 @@
 import { renderToStaticMarkup } from 'react-dom/server'
 import { expect, test } from 'vitest'
+import EpisodeList from './components/ui/EpisodeList'
+import LibraryProvider from './context/LibraryProvider'
+import SessionProvider from './context/SessionProvider'
+import { episodesOf } from './lib/catalog'
 import PosterCard from './components/ui/PosterCard'
 import type { Title } from './data/types'
 
@@ -25,4 +29,18 @@ test('PosterCard renders a placeholder when no poster path is available', () => 
   const markup = renderToStaticMarkup(<PosterCard title={{ ...movie, posterPath: '' }} />)
   expect(markup).not.toContain('<img')
   expect(markup).toContain('Sample title')
+})
+
+test('EpisodeList renders seasons and disabled controls for a logged-out visitor', () => {
+  const markup = renderToStaticMarkup(
+    <SessionProvider>
+      <LibraryProvider>
+        <EpisodeList episodes={episodesOf(168096874)} />
+      </LibraryProvider>
+    </SessionProvider>,
+  )
+  expect(markup).toContain('فصل ۱')
+  expect(markup).toContain('Rapture')
+  expect(markup).toContain('type="checkbox"')
+  expect(markup).toContain('disabled=""')
 })

@@ -1,8 +1,22 @@
 .banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1) var(--space-3);
   padding: var(--space-2) var(--space-4);
   background: var(--surface);
   text-align: center;
   font-size: .875rem;
+}
+
+.banner button {
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--foreground);
+  background: var(--background);
+  cursor: pointer;
 }
 
 .header {
@@ -59,6 +73,7 @@
   padding: var(--space-1) var(--space-3);
   color: inherit;
   background: transparent;
+  cursor: pointer;
   text-decoration: none;
 }
 

@@ -1,4 +1,6 @@
 import { notFound } from 'next/navigation'
+import EpisodeList from '../../../components/ui/EpisodeList'
+import LibraryToggle from '../../../components/ui/LibraryToggle'
 import { episodesOf, findTitle, posterUrl, search } from '../../../lib/catalog'
 import { formatDate } from '../../../lib/dates'
 import shared from '../../../styles/shared.module.css'
@@ -15,8 +17,6 @@ export default async function SeriesPage({ params }: { params: Promise<{ id: str
   const series = findTitle('series', Number(id))
   if (!series) notFound()
 
-  const seasons = Map.groupBy(episodesOf(series.id), (episode) => episode.seasonNumber)
-
   return (
     <main className={shared.page}>
       <div className={shared.detail}>
@@ -32,24 +32,12 @@ export default async function SeriesPage({ params }: { params: Promise<{ id: str
               {series.genres.map((genre) => <li key={genre}>{genre}</li>)}
             </ul>
           )}
+          <LibraryToggle kind="series" id={series.id} />
         </div>
       </div>
       <section className={styles.episodes} aria-labelledby="episodes-heading">
         <h2 id="episodes-heading">قسمت‌ها</h2>
-        {seasons.size === 0 && <p>قسمتی یافت نشد</p>}
-        {[...seasons.keys()].sort((a, b) => a - b).map((season) => (
-          <details key={season} open>
-            <summary>فصل {season.toLocaleString('fa-IR')}</summary>
-            <ol>
-              {seasons.get(season)?.toSorted((a, b) => a.episodeNumber - b.episodeNumber).map((episode) => (
-                <li key={episode.id} value={episode.episodeNumber}>
-                  <bdi>{episode.title}</bdi>
-                  <time dateTime={episode.airDate}>{formatDate(episode.airDate)}</time>
-                </li>
-              ))}
-            </ol>
-          </details>
-        ))}
+        <EpisodeList episodes={episodesOf(series.id)} />
       </section>
     </main>
   )
