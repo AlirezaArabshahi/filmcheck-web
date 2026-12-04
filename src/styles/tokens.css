@@ -1,5 +1,7 @@
 :root {
+  color-scheme: light dark;
   --primary: #f97316;
+  --on-primary: #1f2937;
   --background: #ffffff;
   --foreground: #1f2937;
   --muted: #6b7280;
@@ -18,4 +20,14 @@
   --radius-sm: .375rem;
   --radius-md: .75rem;
   --content-width: 75rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #15181e;
+    --foreground: #f0f3f7;
+    --muted: #a9b3c1;
+    --border: rgba(255, 255, 255, .18);
+    --surface: #242a33;
+  }
 }

@@ -2,6 +2,12 @@
 
 دموی فارسی و راست‌به‌چپ برای جستجوی فیلم و سریال، دیدن تقویم انتشار و ثبت تماشا. کاتالوگ از فایل محلی خوانده می‌شود و حساب دمو و کتابخانه در مرورگر ذخیره می‌شوند.
 
+[نشانی دموی آنلاین در GitHub Pages](https://alirezaarabshahi.github.io/filmcheck-web/)
+
+![صفحهٔ خانه در دسکتاپ](docs/screenshots/home.png)
+
+<img src="docs/screenshots/calendar.png" alt="تقویم انتشار در موبایل" width="300">
+
 ## اجرای محلی
 
 با Node.js 22 در پوشهٔ پروژه اجرا کنید.
@@ -16,5 +22,3 @@ npm run dev
 ## داده‌ها و منابع
 
 کاتالوگ و تقویم دمو در `src/data/catalog.json` هستند. پوسترها از ویکی‌مدیا کامنز آمده‌اند و مجوز هر تصویر در [فهرست منابع و مجوزها](public/demo/CREDITS.md) آمده است. در اتصال به کاتالوگ واقعی از TMDB استفاده می‌شود. این محصول توسط TMDB تأیید یا پشتیبانی نشده است.
-
-[نشانی دموی آنلاین در GitHub Pages](https://alirezaarabshahi.github.io/filmcheck-web/)

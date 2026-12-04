@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import EpisodeList from '../../../components/ui/EpisodeList'
 import LibraryToggle from '../../../components/ui/LibraryToggle'
@@ -10,6 +11,16 @@ export const dynamicParams = false
 
 export function generateStaticParams() {
   return search({ kind: 'series' }).map(({ id }) => ({ id: String(id) }))
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
+  const { id } = await params
+  const title = findTitle('series', Number(id))
+  if (!title) notFound()
+
+  const name = `${title.title} | فیلم‌چک`
+  const description = `اطلاعات سریال ${title.title} در فیلم‌چک · ${formatDate(title.releaseDate)}`
+  return { title: name, description, openGraph: { title: name, description } }
 }
 
 export default async function SeriesPage({ params }: { params: Promise<{ id: string }> }) {

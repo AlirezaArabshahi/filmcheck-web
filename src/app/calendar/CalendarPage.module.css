@@ -17,6 +17,7 @@
 .filters button[aria-pressed='true'] {
   border-color: var(--primary);
   background: var(--primary);
+  color: var(--on-primary);
 }
 
 .day {
@@ -38,7 +39,7 @@
   padding-inline: var(--space-2);
   border-radius: var(--radius-sm);
   background: var(--primary);
-  color: var(--foreground);
+  color: var(--on-primary);
   font-size: .75rem;
 }
 
@@ -87,4 +88,15 @@
   .poster {
     transition: opacity 120ms ease;
   }
+}
+
+.followed {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-block-start: var(--space-3);
+}
+
+.followed input {
+  accent-color: var(--primary);
 }

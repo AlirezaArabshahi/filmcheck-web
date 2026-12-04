@@ -1,6 +1,6 @@
 import catalog from '../data/catalog.json'
 import type { CalendarEntry, Episode, Title } from '../data/types'
-import { DEMO_TODAY } from './dates'
+import { DEMO_TODAY, daysUntil } from './dates'
 
 const titles: Title[] = [
   ...catalog.movies.map((movie): Title => ({
@@ -56,6 +56,17 @@ export function findTitle(kind: Title['kind'], id: number) {
 
 export function episodesOf(seriesId: number) {
   return episodes[seriesId] ?? []
+}
+
+export function episodesAroundToday(followedIds: readonly number[]) {
+  return followedIds.flatMap(episodesOf)
+    .filter(({ airDate }) => Math.abs(daysUntil(airDate)) <= 7)
+    .sort((a, b) => a.airDate.localeCompare(b.airDate))
+}
+
+export function nextUnwatchedEpisode(episodes: readonly Episode[], watchedIds: readonly number[]) {
+  return episodes.toSorted((a, b) => a.seasonNumber - b.seasonNumber || a.episodeNumber - b.episodeNumber)
+    .find(({ id }) => !watchedIds.includes(id))
 }
 
 export function calendarEntries(): CalendarEntry[] {

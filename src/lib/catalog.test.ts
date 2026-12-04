@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { calendarEntries, episodesOf, released, search, upcoming } from './catalog'
+import { calendarEntries, episodesAroundToday, episodesOf, nextUnwatchedEpisode, released, search, upcoming } from './catalog'
 import { DEMO_TODAY } from './dates'
 
 test('released and upcoming partition the catalog in date order', () => {
@@ -32,4 +32,16 @@ test('episodes belong to the requested series', () => {
 test('calendar is sorted in ascending date order', () => {
   const dates = calendarEntries().map(({ date }) => date)
   expect(dates).toEqual([...dates].sort())
+})
+
+test('followed releases include demo today and the seventh day', () => {
+  expect(episodesAroundToday([168096875])).toEqual([])
+  expect(episodesAroundToday([168096874]).map(({ airDate }) => airDate))
+    .toEqual(['2024-09-26', '2024-10-03'])
+})
+
+test('next unwatched episode uses season order and skips watched episodes', () => {
+  const episodes = episodesOf(168096874)
+  expect(nextUnwatchedEpisode(episodes.toReversed(), [episodes[0].id])).toEqual(episodes[1])
+  expect(nextUnwatchedEpisode(episodes, episodes.map(({ id }) => id))).toBeUndefined()
 })

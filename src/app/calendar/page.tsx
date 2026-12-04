@@ -2,6 +2,8 @@
 
 import Link from 'next/link'
 import { useState } from 'react'
+import { useLibrary } from '../../context/LibraryProvider'
+import { useSession } from '../../context/SessionProvider'
 import type { CalendarEntry } from '../../data/types'
 import { calendarEntries, posterUrl } from '../../lib/catalog'
 import { DEMO_TODAY, formatDate } from '../../lib/dates'
@@ -17,7 +19,14 @@ const filters: { label: string; type?: CalendarEntry['type'] }[] = [
 
 export default function CalendarPage() {
   const [type, setType] = useState<CalendarEntry['type']>()
-  const visible = type ? entries.filter((entry) => entry.type === type) : entries
+  const [followedOnly, setFollowedOnly] = useState(false)
+  const { loggedIn } = useSession()
+  const { state } = useLibrary()
+  const followedLinks = new Set(state.follows.map((id) => `/series/${id}`))
+  const visible = entries.filter((entry) =>
+    (!type || entry.type === type) &&
+    (!loggedIn || !followedOnly || (entry.type === 'series' && followedLinks.has(entry.href))),
+  )
   const days = Map.groupBy(visible, (entry) => entry.date)
 
   return (
@@ -37,6 +46,13 @@ export default function CalendarPage() {
           </button>
         ))}
       </div>
+      {loggedIn && (
+        <label className={styles.followed}>
+          <input type="checkbox" checked={followedOnly} onChange={(event) => setFollowedOnly(event.target.checked)} />
+          فقط دنبال‌شده‌ها
+        </label>
+      )}
+      {visible.length === 0 && <p>انتشاری برای این فیلترها یافت نشد.</p>}
       {[...days].map(([date, releases]) => (
         <section key={date} className={styles.day} aria-labelledby={`day-${date}`}>
           <h2 id={`day-${date}`}>

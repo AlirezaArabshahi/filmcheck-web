@@ -25,6 +25,7 @@ function isLibrary(value: unknown): value is Library {
 const library = createStoredState('library', emptyLibrary, isLibrary)
 const LibraryContext = createContext<{
   state: Library
+  markEpisodesWatched: (ids: number[]) => void
   toggle: (list: keyof Library, id: number) => void
 } | null>(null)
 
@@ -37,11 +38,18 @@ function toggle(list: keyof Library, id: number) {
   }))
 }
 
+function markEpisodesWatched(ids: number[]) {
+  library.update((state) => ({
+    ...state,
+    watchedEpisodes: [...new Set([...state.watchedEpisodes, ...ids])],
+  }))
+}
+
 export default function LibraryProvider({ children }: { children: ReactNode }) {
   const state = useSyncExternalStore(library.subscribe, library.getSnapshot, library.getServerSnapshot)
 
   return (
-    <LibraryContext.Provider value={{ state, toggle }}>
+    <LibraryContext.Provider value={{ state, toggle, markEpisodesWatched }}>
       {children}
     </LibraryContext.Provider>
   )

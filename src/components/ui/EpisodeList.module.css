@@ -1,8 +1,23 @@
 .season {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: var(--space-2);
   padding: var(--space-3);
   margin-block-end: var(--space-2);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
+}
+
+@media (max-width: 35rem) {
+  .season {
+    grid-template-columns: 1fr;
+    justify-items: start;
+  }
+
+  .season details {
+    inline-size: 100%;
+  }
 }
 
 .season summary {

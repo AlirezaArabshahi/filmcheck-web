@@ -22,6 +22,7 @@
 .filters button[aria-pressed='true'] {
   border-color: var(--primary);
   background: var(--primary);
+  color: var(--on-primary);
 }
 
 .results {
