@@ -4,6 +4,8 @@
 
 [نشانی دموی آنلاین در GitHub Pages](https://alirezaarabshahi.github.io/filmcheck-web/)
 
+> بک‌اند فیلم‌چک با آخرین نسخهٔ پایدار ASP.NET Core توسعه می‌یابد و به‌زودی در یک مخزن جداگانه در GitHub منتشر می‌شود.
+
 ![صفحهٔ خانه در دسکتاپ](docs/screenshots/home.png)
 
 <img src="docs/screenshots/calendar.png" alt="تقویم انتشار در موبایل" width="300">
