@@ -1,0 +1,598 @@
+{
+  "movies": [
+    {
+      "id": 192079629,
+      "tmdbId": 192079629,
+      "title": "A Colisão dos Destinos",
+      "posterPath": "/demo/posters/192079629.webp",
+      "releaseDate": "2026",
+      "genreNames": "درام"
+    },
+    {
+      "id": 189924000,
+      "tmdbId": 189924000,
+      "title": "Ho Sé Tot",
+      "posterPath": "/demo/posters/189924000.webp",
+      "releaseDate": "2026",
+      "genreNames": "کمدی"
+    },
+    {
+      "id": 195081226,
+      "tmdbId": 195081226,
+      "title": "Flor da Paisagem",
+      "posterPath": "/demo/posters/195081226.webp",
+      "releaseDate": "2026",
+      "genreNames": "مستند"
+    },
+    {
+      "id": 188814003,
+      "tmdbId": 188814003,
+      "title": "Kemet: Year One",
+      "posterPath": "/demo/posters/188814003.webp",
+      "releaseDate": "2026"
+    },
+    {
+      "id": 195080638,
+      "tmdbId": 195080638,
+      "title": "Mergulho",
+      "posterPath": "/demo/posters/195080638.webp",
+      "releaseDate": "2026"
+    },
+    {
+      "id": 184885315,
+      "tmdbId": 184885315,
+      "title": "The Moment",
+      "posterPath": "/demo/posters/184885315.webp",
+      "releaseDate": "2026",
+      "genreNames": "کمدی"
+    },
+    {
+      "id": 203769861,
+      "tmdbId": 203769861,
+      "title": "Vampirite ot Norich",
+      "posterPath": "/demo/posters/203769861.webp",
+      "releaseDate": "2026"
+    },
+    {
+      "id": 159588556,
+      "tmdbId": 159588556,
+      "title": "Machine de rêve",
+      "posterPath": "/demo/posters/159588556.webp",
+      "releaseDate": "2025",
+      "genreNames": "مستند"
+    },
+    {
+      "id": 164232360,
+      "tmdbId": 164232360,
+      "title": "Blame",
+      "posterPath": "/demo/posters/164232360.webp",
+      "releaseDate": "2025",
+      "genreNames": "مستند"
+    },
+    {
+      "id": 162045744,
+      "tmdbId": 162045744,
+      "title": "Cadavre Exquis",
+      "posterPath": "/demo/posters/162045744.webp",
+      "releaseDate": "2025"
+    },
+    {
+      "id": 159925443,
+      "tmdbId": 159925443,
+      "title": "Esaaf",
+      "posterPath": "/demo/posters/159925443.webp",
+      "releaseDate": "2025",
+      "genreNames": "کمدی"
+    },
+    {
+      "id": 179396312,
+      "tmdbId": 179396312,
+      "title": "KINDness",
+      "posterPath": "/demo/posters/179396312.webp",
+      "releaseDate": "2025"
+    },
+    {
+      "id": 162759871,
+      "tmdbId": 162759871,
+      "title": "Michee",
+      "posterPath": "/demo/posters/162759871.webp",
+      "releaseDate": "2025"
+    },
+    {
+      "id": 155358069,
+      "tmdbId": 155358069,
+      "title": "No te mueras por mí",
+      "posterPath": "/demo/posters/155358069.webp",
+      "releaseDate": "2025",
+      "genreNames": "درام"
+    },
+    {
+      "id": 149978722,
+      "tmdbId": 149978722,
+      "title": "Retakan Kaca Dirumahku",
+      "posterPath": "/demo/posters/149978722.webp",
+      "releaseDate": "2025"
+    },
+    {
+      "id": 196668869,
+      "tmdbId": 196668869,
+      "title": "Yalnızlık",
+      "posterPath": "/demo/posters/196668869.webp",
+      "releaseDate": "2025"
+    },
+    {
+      "id": 203769718,
+      "tmdbId": 203769718,
+      "title": "One Gram of Life",
+      "posterPath": "/demo/posters/203769718.webp",
+      "releaseDate": "2025"
+    },
+    {
+      "id": 203769846,
+      "tmdbId": 203769846,
+      "title": "Meraklii",
+      "posterPath": "/demo/posters/203769846.webp",
+      "releaseDate": "2025"
+    },
+    {
+      "id": 203769827,
+      "tmdbId": 203769827,
+      "title": "Skandalnite",
+      "posterPath": "/demo/posters/203769827.webp",
+      "releaseDate": "2025"
+    },
+    {
+      "id": 184905761,
+      "tmdbId": 184905761,
+      "title": "A luci spente",
+      "posterPath": "/demo/posters/184905761.webp",
+      "releaseDate": "2024",
+      "genreNames": "مستند"
+    },
+    {
+      "id": 144930798,
+      "tmdbId": 144930798,
+      "title": "Era Oculta",
+      "posterPath": "/demo/posters/144930798.webp",
+      "releaseDate": "2024"
+    },
+    {
+      "id": 195322316,
+      "tmdbId": 195322316,
+      "title": "Na Mão do Palhaço",
+      "posterPath": "/demo/posters/195322316.webp",
+      "releaseDate": "2024"
+    },
+    {
+      "id": 172954861,
+      "tmdbId": 172954861,
+      "title": "Oversteer",
+      "posterPath": "/demo/posters/172954861.webp",
+      "releaseDate": "2024",
+      "genreNames": "درام"
+    },
+    {
+      "id": 159863957,
+      "tmdbId": 159863957,
+      "title": "Sew Torn",
+      "posterPath": "/demo/posters/159863957.webp",
+      "releaseDate": "2024",
+      "genreNames": "هیجان‌انگیز"
+    },
+    {
+      "id": 203769747,
+      "tmdbId": 203769747,
+      "title": "Story-ta",
+      "posterPath": "/demo/posters/203769747.webp",
+      "releaseDate": "2024"
+    },
+    {
+      "id": 203769734,
+      "tmdbId": 203769734,
+      "title": "Cybercrime",
+      "posterPath": "/demo/posters/203769734.webp",
+      "releaseDate": "2024"
+    },
+    {
+      "id": 203769805,
+      "tmdbId": 203769805,
+      "title": "Rusalki",
+      "posterPath": "/demo/posters/203769805.webp",
+      "releaseDate": "2024"
+    },
+    {
+      "id": 203769786,
+      "tmdbId": 203769786,
+      "title": "Murda Boyz: The Movie",
+      "posterPath": "/demo/posters/203769786.webp",
+      "releaseDate": "2023"
+    },
+    {
+      "id": 155076773,
+      "tmdbId": 155076773,
+      "title": "Pisces",
+      "posterPath": "/demo/posters/155076773.webp",
+      "releaseDate": "2023",
+      "genreNames": "انیمیشن"
+    },
+    {
+      "id": 110080441,
+      "tmdbId": 110080441,
+      "title": "Mavka: The Forest Song",
+      "posterPath": "/demo/posters/110080441.webp",
+      "releaseDate": "2023-03-02",
+      "genreNames": "انیمیشن"
+    },
+    {
+      "id": 163098016,
+      "tmdbId": 163098016,
+      "title": "Shyrdak",
+      "posterPath": "/demo/posters/163098016.webp",
+      "releaseDate": "2023"
+    },
+    {
+      "id": 162973834,
+      "tmdbId": 162973834,
+      "title": "The Big Brother",
+      "posterPath": "/demo/posters/162973834.webp",
+      "releaseDate": "2023"
+    },
+    {
+      "id": 145368663,
+      "tmdbId": 145368663,
+      "title": "Wrongful Death",
+      "posterPath": "/demo/posters/145368663.webp",
+      "releaseDate": "2023",
+      "genreNames": "هیجان‌انگیز"
+    },
+    {
+      "id": 201358801,
+      "tmdbId": 201358801,
+      "title": "Every Heaven in Between",
+      "posterPath": "/demo/posters/201358801.webp",
+      "releaseDate": "2022"
+    },
+    {
+      "id": 131426942,
+      "tmdbId": 131426942,
+      "title": "Art Is a State of Mind",
+      "posterPath": "/demo/posters/131426942.webp",
+      "releaseDate": "2022",
+      "genreNames": "مستند"
+    },
+    {
+      "id": 126666277,
+      "tmdbId": 126666277,
+      "title": "Charge",
+      "posterPath": "/demo/posters/126666277.webp",
+      "releaseDate": "2022-12-15",
+      "genreNames": "انیمیشن"
+    },
+    {
+      "id": 130435192,
+      "tmdbId": 130435192,
+      "title": "Ferite",
+      "posterPath": "/demo/posters/130435192.webp",
+      "releaseDate": "2022"
+    },
+    {
+      "id": 131115343,
+      "tmdbId": 131115343,
+      "title": "First to Stand",
+      "posterPath": "/demo/posters/131115343.webp",
+      "releaseDate": "2022",
+      "genreNames": "مستند"
+    },
+    {
+      "id": 203769767,
+      "tmdbId": 203769767,
+      "title": "BG Monsters",
+      "posterPath": "/demo/posters/203769767.webp",
+      "releaseDate": "2022"
+    },
+    {
+      "id": 125301630,
+      "tmdbId": 125301630,
+      "title": "Tug of War",
+      "posterPath": "/demo/posters/125301630.webp",
+      "releaseDate": "2021",
+      "genreNames": "درام"
+    },
+    {
+      "id": 104185630,
+      "tmdbId": 104185630,
+      "title": "Nico",
+      "posterPath": "/demo/posters/104185630.webp",
+      "releaseDate": "2021",
+      "genreNames": "درام"
+    },
+    {
+      "id": 112546266,
+      "tmdbId": 112546266,
+      "title": "Ganjil",
+      "posterPath": "/demo/posters/112546266.webp",
+      "releaseDate": "2021"
+    }
+  ],
+  "series": [
+    {
+      "id": 168096875,
+      "tmdbId": 168096875,
+      "title": "4 Play",
+      "posterPath": "/demo/posters/168096875.webp",
+      "firstAirDate": "2025-02-06",
+      "genres": [
+        "درام"
+      ],
+      "network": "Showmax"
+    },
+    {
+      "id": 168096876,
+      "tmdbId": 168096876,
+      "title": "Big Girl Small World",
+      "posterPath": "/demo/posters/168096876.webp",
+      "firstAirDate": "2024-05-08",
+      "genres": [
+        "کمدی"
+      ],
+      "network": "Showmax"
+    },
+    {
+      "id": 142353237,
+      "tmdbId": 142353237,
+      "title": "Encrypted",
+      "posterPath": "/demo/posters/142353237.webp",
+      "firstAirDate": "2022-06-28",
+      "genres": [
+        "هیجان‌انگیز"
+      ],
+      "network": "KLiKK"
+    },
+    {
+      "id": 136598604,
+      "tmdbId": 136598604,
+      "title": "Honeymoon",
+      "posterPath": "/demo/posters/136598604.webp",
+      "firstAirDate": "2023-05-19",
+      "genres": [
+        "جنایی"
+      ],
+      "network": "KLiKK"
+    },
+    {
+      "id": 168096874,
+      "tmdbId": 168096874,
+      "title": "Subterranea",
+      "posterPath": "/demo/posters/168096874.webp",
+      "firstAirDate": "2024-09-26",
+      "genres": [
+        "علمی‌تخیلی"
+      ],
+      "network": "Showmax"
+    },
+    {
+      "id": 169214150,
+      "tmdbId": 169214150,
+      "title": "Single Kiasi",
+      "posterPath": "/demo/posters/169214150.webp",
+      "firstAirDate": "2022",
+      "genres": [
+        "درام"
+      ],
+      "network": "Showmax"
+    },
+    {
+      "id": 83555950,
+      "tmdbId": 83555950,
+      "title": "Super Laundeys",
+      "posterPath": "/demo/posters/83555950.webp",
+      "firstAirDate": "2019",
+      "genres": [
+        "کمدی"
+      ]
+    },
+    {
+      "id": 93971552,
+      "tmdbId": 93971552,
+      "title": "Benza English",
+      "posterPath": "/demo/posters/93971552.webp",
+      "firstAirDate": "2020",
+      "genres": [
+        "کمدی"
+      ]
+    }
+  ],
+  "episodesBySeriesId": {
+    "168096874": [
+      {
+        "id": 3157444,
+        "seriesId": 168096874,
+        "tmdbId": 168096874,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "Rapture",
+        "airDate": "2024-09-26",
+        "network": "Showmax"
+      },
+      {
+        "id": 3157582,
+        "seriesId": 168096874,
+        "tmdbId": 168096874,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Genesis",
+        "airDate": "2024-10-03",
+        "network": "Showmax"
+      },
+      {
+        "id": 3157583,
+        "seriesId": 168096874,
+        "tmdbId": 168096874,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "Pestilence",
+        "airDate": "2024-10-10",
+        "network": "Showmax"
+      },
+      {
+        "id": 3157584,
+        "seriesId": 168096874,
+        "tmdbId": 168096874,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "Famine",
+        "airDate": "2024-10-17",
+        "network": "Showmax"
+      },
+      {
+        "id": 3157585,
+        "seriesId": 168096874,
+        "tmdbId": 168096874,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "The Pale Horse",
+        "airDate": "2024-10-24",
+        "network": "Showmax"
+      },
+      {
+        "id": 3157586,
+        "seriesId": 168096874,
+        "tmdbId": 168096874,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "Toharani",
+        "airDate": "2024-10-31",
+        "network": "Showmax"
+      },
+      {
+        "id": 3157587,
+        "seriesId": 168096874,
+        "tmdbId": 168096874,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Revelations",
+        "airDate": "2024-11-07",
+        "network": "Showmax"
+      },
+      {
+        "id": 3157588,
+        "seriesId": 168096874,
+        "tmdbId": 168096874,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Memento Mori",
+        "airDate": "2024-11-14",
+        "network": "Showmax"
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "id": "movie-110080441",
+      "type": "movies",
+      "title": "Mavka: The Forest Song",
+      "date": "2023-03-02",
+      "subtitle": "اکران فیلم",
+      "posterPath": "/demo/posters/110080441.webp",
+      "href": "/movies/110080441"
+    },
+    {
+      "id": "movie-126666277",
+      "type": "movies",
+      "title": "Charge",
+      "date": "2022-12-15",
+      "subtitle": "اکران فیلم",
+      "posterPath": "/demo/posters/126666277.webp",
+      "href": "/movies/126666277"
+    },
+    {
+      "id": "episode-3157444",
+      "type": "series",
+      "title": "Subterranea",
+      "date": "2024-09-26",
+      "subtitle": "S01E01 • Rapture",
+      "countries": "KE",
+      "posterPath": "/demo/posters/168096874.webp",
+      "href": "/series/168096874"
+    },
+    {
+      "id": "episode-3157582",
+      "type": "series",
+      "title": "Subterranea",
+      "date": "2024-10-03",
+      "subtitle": "S01E02 • Genesis",
+      "countries": "KE",
+      "posterPath": "/demo/posters/168096874.webp",
+      "href": "/series/168096874"
+    },
+    {
+      "id": "episode-3157583",
+      "type": "series",
+      "title": "Subterranea",
+      "date": "2024-10-10",
+      "subtitle": "S01E03 • Pestilence",
+      "countries": "KE",
+      "posterPath": "/demo/posters/168096874.webp",
+      "href": "/series/168096874"
+    },
+    {
+      "id": "episode-3157584",
+      "type": "series",
+      "title": "Subterranea",
+      "date": "2024-10-17",
+      "subtitle": "S01E04 • Famine",
+      "countries": "KE",
+      "posterPath": "/demo/posters/168096874.webp",
+      "href": "/series/168096874"
+    },
+    {
+      "id": "episode-3157585",
+      "type": "series",
+      "title": "Subterranea",
+      "date": "2024-10-24",
+      "subtitle": "S01E05 • The Pale Horse",
+      "countries": "KE",
+      "posterPath": "/demo/posters/168096874.webp",
+      "href": "/series/168096874"
+    },
+    {
+      "id": "episode-3157586",
+      "type": "series",
+      "title": "Subterranea",
+      "date": "2024-10-31",
+      "subtitle": "S01E06 • Toharani",
+      "countries": "KE",
+      "posterPath": "/demo/posters/168096874.webp",
+      "href": "/series/168096874"
+    },
+    {
+      "id": "episode-3157587",
+      "type": "series",
+      "title": "Subterranea",
+      "date": "2024-11-07",
+      "subtitle": "S01E07 • Revelations",
+      "countries": "KE",
+      "posterPath": "/demo/posters/168096874.webp",
+      "href": "/series/168096874"
+    },
+    {
+      "id": "episode-3157588",
+      "type": "series",
+      "title": "Subterranea",
+      "date": "2024-11-14",
+      "subtitle": "S01E08 • Memento Mori",
+      "countries": "KE",
+      "posterPath": "/demo/posters/168096874.webp",
+      "href": "/series/168096874"
+    }
+  ],
+  "genres": [
+    "انیمیشن",
+    "جنایی",
+    "درام",
+    "علمی‌تخیلی",
+    "مستند",
+    "هیجان‌انگیز",
+    "کمدی"
+  ]
+}
